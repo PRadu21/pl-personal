@@ -239,9 +239,16 @@ th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding-top:
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
 /* === CONFIGURARE FIREBASE: se completeaza o singura data === */
-const FIREBASE_CONFIG = null;
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyCU7OLA_ST95jHiurYmq85xwtaWBb8-UEE",
+  authDomain: "pl-personal-b1e5d.firebaseapp.com",
+  projectId: "pl-personal-b1e5d",
+  storageBucket: "pl-personal-b1e5d.firebasestorage.app",
+  messagingSenderId: "480342367686",
+  appId: "1:480342367686:web:3d04e7bbf98e426024e6c7"
+};
 const HOUSEHOLD = 'casa';
-const EMAILS = { u1: '', u2: '' };
+const EMAILS = { u1: 'radu.pais21@gmail.com', u2: 'laura.simeanu@gmail.com' };
 </script>
 <script>
 {
@@ -266,7 +273,7 @@ const shift=(ym,k)=>{let[y,m]=ym.split('-').map(Number);m+=k;while(m<1){m+=12;y-
 const label=ym=>{const[y,m]=ym.split('-').map(Number);return ML[m-1]+' '+y};
 const LK='pl3-tx',LN='pl3-names',LV='pl3-view';
 
-let cur=today().slice(0,7),tx=[],names={u1:'Radu',u2:'Partener',common:'Comun'},view='all',filt='all',q='',editing=null,toastTimer=null;
+let cur=today().slice(0,7),tx=[],names={u1:'Radu',u2:'Laura',common:'Comun'},view='all',filt='all',q='',editing=null,toastTimer=null;
 let custom={in:[],out:[]};
 const catsOf=t=>[...CAT[t],...(custom[t]||[]).filter(c=>!CAT[t].includes(c))];
 let form={type:'out',sec:'common',from:'u1',to:'common',cat:''};
